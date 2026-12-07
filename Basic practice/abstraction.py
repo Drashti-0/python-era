@@ -12,7 +12,7 @@ class cow(animal):
     def make_sound(self):
         print("Moo!!")
         
-        
+         
 lion=lion()
 lion.make_sound()
 
