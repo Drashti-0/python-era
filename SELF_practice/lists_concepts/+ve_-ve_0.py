@@ -4,7 +4,7 @@ for i in numbers:
     count =0
     xx=0
     xxx=0
-    if(i>0):
+    if(i>0): 
         count=count+1
         
     elif(i<0):
