@@ -12,7 +12,7 @@ for i in numbers:
        
     else:
        xxx=xxx+1
-        
+         
 print("POSITIVE COUNT IS:",count) 
 
 print("NEGAATIVE COUNT IS: ",xx)
