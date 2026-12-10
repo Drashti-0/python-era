@@ -3,7 +3,7 @@ class student:
     branch="CSE"
     semester=3
     
-    def __init__(self,name,branch,semester):
+    def __init__(self,name,branch,semester): 
         self.name=name
         self.branch=branch
         self.semester=semester
