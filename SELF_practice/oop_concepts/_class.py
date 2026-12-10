@@ -2,7 +2,7 @@ class student:
     name="Drashti"
     branch="CSE"
     semester=3
-    
+     
     def __init__(self,name,branch,semester): 
         self.name=name
         self.branch=branch
