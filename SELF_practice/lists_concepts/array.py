@@ -4,7 +4,7 @@ print(numbers[0])
 b=len(numbers)-1
 
 
-
+ 
 print(" ")
 print("First 3: ")
 for i in range(0, 3):
