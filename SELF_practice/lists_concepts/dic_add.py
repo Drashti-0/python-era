@@ -6,7 +6,7 @@ student={
     
     "cgpa":7.98
     
-}
+} 
 
 student.update({"clg" : "Charusat"})
 print(student)
