@@ -5,7 +5,7 @@ student={
     "semester":3,
     
     "cgpa":7.98
-   
+    
 }
 
 student.update({"clg" : "Charusat"})
