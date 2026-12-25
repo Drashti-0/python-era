@@ -7,7 +7,7 @@ while i<=10:
     i+=1
     
 print("outside loop now")
-print(" ")
+print(" ") 
     
 
 
