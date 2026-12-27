@@ -7,7 +7,7 @@ for i in numbers:
     if(i>0): 
         count=count+1
         
-    elif(i<0):
+    elif(i<0): 
        xx=xx+1
        
     else:
