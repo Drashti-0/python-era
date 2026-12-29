@@ -2,7 +2,7 @@ class student:
     name="Drashti"
     age=19
     
-st1=student()
+st1=student() 
 st2=student()
 
 print(st1.name,st1.age)
