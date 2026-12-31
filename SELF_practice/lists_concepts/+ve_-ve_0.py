@@ -5,7 +5,7 @@ for i in numbers:
     xx=0 
     xxx=0
     if(i>0): 
-        count=count+1
+        count=count+1 
         
     elif(i<0): 
        xx=xx+1
